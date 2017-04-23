@@ -3,8 +3,6 @@
 The first step in configuring Android-Smart-Login Library is to implement `SmartLoginCallbacks` in your Login Activity.
 
 ```java
-
-
 public class LoginActivity extends AppCompatActivity implements SmartLoginCallbacks {
 
 ...
