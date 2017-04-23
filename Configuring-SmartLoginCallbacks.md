@@ -1,3 +1,3 @@
 ### SmartLoginCallbacks
 
-First step in configuring 
+The first step in configuring Android-Smart-Login Library is to implement
