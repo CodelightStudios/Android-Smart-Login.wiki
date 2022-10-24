@@ -1,0 +1,1 @@
+compile 'codelight.studios:android-smart-login:1.2'
